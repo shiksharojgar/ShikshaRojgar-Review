@@ -1135,7 +1135,6 @@ if (post.imageUrl.isNotBlank()) {
 
     val postImage = ImageView(this).apply {
         adjustViewBounds = true
-        maxHeight = dp(280)
         scaleType = ImageView.ScaleType.FIT_CENTER
         visibility = View.GONE
         isClickable = true
