@@ -859,7 +859,10 @@ groupImagePreview = imagePreview
 
                 // पहली बार ग्रुप खोलने पर पुरानी पोस्ट को
                 // Channel की तरह Baseline में शामिल करें।
-                if (!prefs.contains("group_last_seen_at")) {
+                if (
+    !prefs.contains("group_last_seen_at") ||
+    prefs.getLong("group_last_seen_at", 0L) <= 0L
+) {
                     val newestPostTime =
                         posts.maxOfOrNull { it.createdAt } ?: 0L
 
