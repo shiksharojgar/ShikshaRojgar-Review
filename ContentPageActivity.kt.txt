@@ -1035,6 +1035,7 @@ if (categoryKey == "jan_upyogi") {
                     )
 
                 }
+}
 
                                 posts.forEach { doc ->
 
@@ -1802,4 +1803,4 @@ postCards.add(
             }
         }
 }
-}
+
