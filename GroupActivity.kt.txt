@@ -1223,13 +1223,21 @@ linksClickable = true
             card.addView(body)
         }
 
-        // 🌐 वेबसाइट और YouTube लिंक प्रीव्यू
+        
+        // 🌐 Group पोस्ट के सभी लिंक का प्रीव्यू
+        val previewLinks = buildString {
+            appendLine(titleText)
+            appendLine(remainingBody)
+            appendLine(post.body)
+        }
+
         LinkPreviewUi.addPreviews(
             context = this,
             container = card,
-            text = post.body,
-            maxLinks = 2
+            text = previewLinks,
+            maxLinks = 6
         )
+
         
                 // --------------------------------------------
         // GROUP POST ACTION BUTTONS
